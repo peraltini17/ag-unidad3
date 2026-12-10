@@ -1,4 +1,0 @@
-seed,ga_distance,baseline_distance,improvement_pct,route
-42,407.812,414.889,1.71,DEP-H-G-F-E-D-I-J-K-A-B-C-L-DEP
-123,350.836,448.660,21.80,DEP-A-B-C-D-E-F-G-H-I-J-K-L-DEP
-2026,363.309,508.336,28.53,DEP-L-I-J-K-A-B-C-D-E-F-G-H-DEP
